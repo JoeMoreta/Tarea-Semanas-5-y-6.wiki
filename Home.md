@@ -157,53 +157,107 @@ R) Mediría en R2 dándome I= 25mA
 
 R)Si se encuentran en paralelo todas las resistencias.
 
+![image](https://user-images.githubusercontent.com/105681693/172318833-8abf231f-1774-49f5-ad9c-41bb52bcfdbc.png)
+
+R) 12V
+
+![image](https://user-images.githubusercontent.com/105681693/172318950-81b33679-d543-4538-bb38-d856843055d8.png)
+![image](https://user-images.githubusercontent.com/105681693/172319033-cf545207-e9fa-44ef-b4c1-56a3cf987db4.png)
+
+R) Rt= 0,64kΩ
+
+![image](https://user-images.githubusercontent.com/105681693/172319233-9df6a9f8-6718-44c1-ae35-a3e176e224d1.png)
+
+R) Posición A, Paralelo (R1 - R4)= 20,55mA
+   Posición B, Paralelo (R1 - R3)= 21,74mA
+   Posición C, Paralelo (R1 - R2)= 23,44mA
+
+![image](https://user-images.githubusercontent.com/105681693/172319766-918de9fb-46c6-4ac5-8e66-dc6213e21c84.png)
+
+R) I5= 175mA
+
+![image](https://user-images.githubusercontent.com/105681693/172319951-589b669e-07a2-4ada-97a6-ecd7dbe2ffb7.png)
+
+R) 0,56MΩ
+
+![image](https://user-images.githubusercontent.com/105681693/172320137-b073d73e-d73e-4da3-97a9-537492264f78.png)
+
+a) RT= 157,95Ω      b) RT= 18,22kΩ       c) RT= 0,89kΩ
+
+![image](https://user-images.githubusercontent.com/105681693/172320424-e38bf4bc-99fc-4649-816d-7faad14355ee.png)
+ 
+R) 5 de 470Ω   ->   94Ω
+   17 de 100Ω  ->   10Ω 
+   2 de 100Ω   ->   50Ω
+
+![image](https://user-images.githubusercontent.com/105681693/172320928-dfa7cf6c-bb16-4403-9f22-ebf7eaa437c9.png)
+
+R2= 910,09Ω
+
+![image](https://user-images.githubusercontent.com/105681693/172321123-efc71ccc-c873-4407-b3cd-5199f8eba230.png)
+
+R) a= 0,97A     b= 75mA
+
+![image](https://user-images.githubusercontent.com/105681693/172321281-d2613d30-c03b-4872-92e2-3ade5508cba0.png)
+
+R) 18kΩ
+
+![image](https://user-images.githubusercontent.com/105681693/172321540-81cb932c-ed1f-4c9f-84e5-745bdab01c39.png)
+
+R) RE1= 99,65kΩ   =>   Posición 1 IT= 0,06mA     Posición 3 I= 0,24mA     Posición 5 I= 0,06mA    
+   RE2= 373kΩ          Posición 2 I= 0,24mA      Posición 4 I= 0,30mA    
+
+![image](https://user-images.githubusercontent.com/105681693/172322303-f6c79448-fe7a-426c-b1bf-8fff23cc1454.png)
+
+R) a: RL=3mA
+   b: RL=10µA
+   c: RL=0,5A
+
+![image](https://user-images.githubusercontent.com/105681693/172322614-14924a26-d24b-4b8f-b34e-a8e32b5f57d4.png)
+
+R)   A1= 0,73IT     A2= 0,27IT     A3= 1IT
+
+![image](https://user-images.githubusercontent.com/105681693/172323034-8c2eb634-7064-41d7-9798-c84bade5dad4.png)
+
+R)  Ir1= 4,8mA    Ir2= 2,4mA    Ir3= 1,6mA    Ir4= 1,2mA
+
+![image](https://user-images.githubusercontent.com/105681693/172323409-7920583c-66fd-468b-b0ca-501e05f51367.png)
+
+R) PT= 1250mW
+
+![image](https://user-images.githubusercontent.com/105681693/172323539-e8100491-f100-4cbb-ba4c-869fd5394b4f.png)
+
+R) IT= 4,09A
+
+![image](https://user-images.githubusercontent.com/105681693/172323682-546d2bd6-b348-4a39-a1bb-5896bfe04ae4.png)
+
+R) La resistencia dañada es la de 1kΩ ya que al momento de quitarla de la sumatoria, para determinar la resistencia total, la corriente que se obtiene es la misma del grafico. Si esta resistencia no se encontrara dañada la corriente total del circuito que es I= 210mA
 
 
+![image](https://user-images.githubusercontent.com/105681693/172324381-7d058d50-25ca-4020-9efc-227fd8d8d04c.png)
 
+R) Lo más probable es que R2 y R3 estén quemadas, dando una corriente total de I=5,55mA
 
+![image](https://user-images.githubusercontent.com/105681693/172324726-83db76de-1dd6-4f9a-9db5-3985ac41e8ca.png)
+![image](https://user-images.githubusercontent.com/105681693/172324789-bb6dea02-9aef-455d-911e-c5b441e43f24.png)
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+R) En 1 - 2= 520Ω
+   En 3 - 4= 520Ω
+   En 1 - 4= 425Ω
 
 ## Conclusiones:
 
-- Gracias a la ley de Ohm pudimos calcular la corriente, voltaje y resistencias de los circuitos con tener 2 medidas.
-- Con el multímetro podemos medir la corriente , voltaje y resistencia de un circuito para comprobar nuestros cálculos.
-- Pudimos calcular la potencia en nuestro circuito gracias a la ecuación dada. 
+- Aprendimos los circuitos en serie junto con sus características.
+- Nos dimos cuenta de la importancia de la ley de los voltajes de Kirchhoff en un circuito en serie
+- Aprendimos los circuitos en paralelo junto con sus características.
+- Nos dimos cuenta de la importancia de la ley de las corriente de Kirchhoff en un circuito en paralelo
 
 ## Recomendaciones:
 
-- Practicar la ley de ohm en sus 3 variantes para retener nuestro conocimiento.
-- Realizar medidas de circuitos ya sean físicas o en simuladores, para generar memoria muscular.
-- Resolver potencia de circuitos como práctica del conocimiento adquirido.
+- Hacer ejercicios de circuitos en serie aplicando su respectiva ley de ohm.
+- Enfatizar la práctica de a ley de voltajes de Kirchhoff en circuitos conectados en serie.
+- Hacer ejercicios de circuitos en paralelo aplicando su respectiva ley de ohm.
+- Enfatizar la práctica de a ley de corrientes de Kirchhoff en circuitos conectados en serie.
 
 ## Bibliografía:
 
