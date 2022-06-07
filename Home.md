@@ -15,155 +15,183 @@
 
 
 ## **Resolución de ejercicios:**
-### Capítulo 3:
+### Capítulo 5:
 
-![image](https://user-images.githubusercontent.com/105681693/170405511-63acf0f6-5f80-4439-bf79-e682b0582f70.png)
+![image](https://user-images.githubusercontent.com/105681693/172308982-bbf0463f-dd61-4996-81c3-7e0e4792869b.png)
 
-I=V/R
+Resistores en serie del R1 al R4 del R5 al R10, del R6 al R12, del R13 al  R16 para interconectar las puntas y que todas los resistores queden en serie serian la punta 1 con 8, la 8 con la 7, la 7 con la 4, la 4 con la 5, la 5 con la 6, la 6 con la 3 y  la 3  con la 2.
 
-![image](https://user-images.githubusercontent.com/105681693/170405849-df97060f-2903-4353-9d83-99bd6bc47839.png)
+![image](https://user-images.githubusercontent.com/105681693/172309209-14a03932-0b82-4c3b-a2e8-1bb8ca9ce66d.png)
 
-R=V/I
+R) 130Ω
 
-![image](https://user-images.githubusercontent.com/105681693/170405939-aa85debb-f353-4f45-9418-66632ab172d3.png)
+![image](https://user-images.githubusercontent.com/105681693/172309353-08e35fda-53cb-4a3a-894e-41ded2a83434.png)
 
-a) 7.5mA     b) 10mA    c) 15mA    d) 20mA   e) 50mA
+R) 100mA
 
-![image](https://user-images.githubusercontent.com/105681693/170406853-6629f2df-e785-4a1b-9182-79cff4c77c80.png)
-
-![image](https://user-images.githubusercontent.com/105681693/170417374-bd4b5bfc-144a-414d-bd34-c77f553c0872.png)
-
-R) Deberá cambiar en 10V la fuente, siento el nuevo voltaje de 30V
-
-![image](https://user-images.githubusercontent.com/105681693/170417530-752c2c45-f3e7-47c4-992e-e29b1af2be73.png)
-
-a)3.33mA        b)55mA        c)58.8mA        d)454.54mA        e)6.6mA
+![image](https://user-images.githubusercontent.com/105681693/172309469-a46e24c3-fcc1-4e12-a9b1-c9da1da62d7a.png)
+![image](https://user-images.githubusercontent.com/105681693/172309606-f86c75f3-d3d4-499c-89c1-e0ec8e97574a.png)
 
 
-![image](https://user-images.githubusercontent.com/105681693/170418049-bd0ee486-d736-4144-9338-7bd634836265.png)
+R) Las otras corrientes que pueden ser medidas serian la R2, R3, _9, y R4 puesto que es un circuito en serie y la corriente se mantiene constante en todos los resistores.
 
-R) 3.63636mA
+![image](https://user-images.githubusercontent.com/105681693/172309820-c688543e-fe70-4f55-bb23-9c34c3f0ac80.png)
 
-![image](https://user-images.githubusercontent.com/105681693/170418345-2e29f465-6841-4da7-bba9-c8d033ff064d.png)
+R) 42,8Ω
 
-R) 374(0.1)= 37.4 => I=V/R => I=12/37.4 => I=320.85mA
+![image](https://user-images.githubusercontent.com/105681693/172309967-c86e1db4-4589-4c0a-9451-d9f630437bd1.png)
 
-![image](https://user-images.githubusercontent.com/105681693/170418956-0c54373e-53fa-46f2-9365-23bf347389b8.png)
-![image](https://user-images.githubusercontent.com/105681693/170418980-4f894d65-319f-40f2-b001-fdcbce0fa8fe.png)
+a) RT=1.0      kΩ+5.6 kΩ+2.kΩ                     =8.8 kΩ
+b) RT=4.7      Ω+10 Ω+12 Ω                        =26.7 Ω
+c) RT=1.0      MΩ+560 kΩ+5.6 MΩ +680 kΩ+10 MΩ     =17.84 MΩ
 
-a) 0.01V   b) 1.65V   c) 16800V   d) 3.52V   e) 0.25V   f) 750000V   g) 8500V   h)3.52mV
+![image](https://user-images.githubusercontent.com/105681693/172310236-3235eab8-c6f9-4a98-9764-76c06c81173c.png)
 
+R(T_1 )=6(56Ω)=336 Ω
+R(T_2 )=8(100Ω)=800 Ω                          
+R(T_3 )=2(22Ω)=44 Ω
 
-![image](https://user-images.githubusercontent.com/105681693/170419637-c68b00ac-706f-4611-b57b-df8e3d29da06.png)
+RT=R(T1 )+R(T2 )+R(T3 )=336Ω+800 Ω+44 Ω=1180Ω
 
-![image](https://user-images.githubusercontent.com/105681693/170419708-daf010b5-0127-4f12-973d-1fa924d72453.png)
+![image](https://user-images.githubusercontent.com/105681693/172310392-cc7e5f0e-8a1f-461b-8f63-25aaae4865c9.png)
+
+R_T=2(5.6kΩ)+2(2.2kV)+2(1kΩ)+4(100Ω)=18000=kΩ
+
+![image](https://user-images.githubusercontent.com/105681693/172310528-e7d41ae6-0938-40ea-a1cc-6e55ee57ee60.png)
+
+R) a) 2010Ω
+   b) Cuando cambia el interruptor 3670 Ω 
+
+![image](https://user-images.githubusercontent.com/105681693/172311038-5ed3e063-5c26-4b36-96dd-87dd4b748e2f.png)
+
+ a) Rt= 8.8kΩ        b) Rt= 3.76MΩ
+
+![image](https://user-images.githubusercontent.com/105681693/172311390-066c74c9-85a7-4fa0-8aa0-16f31509670f.png)
+
+R) 2,24mA
  
-a) 5Ω   b) 2Ω   c) 10Ω   d) 0.55Ω   e) 300Ω
+![image](https://user-images.githubusercontent.com/105681693/172311483-663450ff-bfe3-4961-a32d-fbfd8047a46d.png)
+![image](https://user-images.githubusercontent.com/105681693/172311511-bd883595-d82d-4e5f-86b0-e773e7aa8375.png)
 
-![image](https://user-images.githubusercontent.com/105681693/170420006-153f6209-82be-48e9-9fe2-d5e1189da21c.png)
+R) Vr1= 1.008 V     R3= 179.67 Ω      Rt= 713.94 Ω
 
-R) 3000Ω
+![image](https://user-images.githubusercontent.com/105681693/172311726-2faaf4c5-2a52-42d0-8300-85e91e1fe07f.png)
+![image](https://user-images.githubusercontent.com/105681693/172311760-b417f28f-4fa2-49c1-abc8-f460d71a2ef0.png)
 
-![image](https://user-images.githubusercontent.com/105681693/170420137-5d767c6f-425a-4640-9ffb-bf849a717690.png)
+R) En posición C= 59.6μA   En posición B= 160.71μA   En posición A= 391.30μA
 
-R) Lo más recomendable es armar un circuito en serie con la fuente de 12V y la resistencia, seguido calculamos 
-la corriente con el amperímetro y despejamos R de la ley de Ohm ( I=V/R ) para calcular la resistencia.
+![image](https://user-images.githubusercontent.com/105681693/172311927-5560a021-7c26-452d-8148-84e53186cf7e.png)
 
-![image](https://user-images.githubusercontent.com/105681693/170420407-8057519a-7b3a-481e-925a-73ddcd543f64.png)
+R) 9V
 
-R) 45Ω
+![image](https://user-images.githubusercontent.com/105681693/172312137-05fc50b3-d416-46c7-8de0-4f5752c8858d.png)
 
-![image](https://user-images.githubusercontent.com/105681693/170422031-2cc108ce-7242-4728-94db-ca1d54c02266.png)
+R) 26V
+
+![image](https://user-images.githubusercontent.com/105681693/172312270-1559f7c7-e19b-4835-bf19-71328a15a4c2.png)
+![image](https://user-images.githubusercontent.com/105681693/172312313-aa3a10cd-987a-4ffa-b5f6-eaf72c61bf90.png)
+
+R) Para a= 6,8V       Para b) Vs=RI+2RI+3RI+4RI
+
+
+![image](https://user-images.githubusercontent.com/105681693/172312823-6d729b3f-a930-4bdb-a727-525b6147ba36.png)
+![image](https://user-images.githubusercontent.com/105681693/172312856-472e14cb-f307-4634-99ce-a022a0bab6f1.png)
+
+R1= 560Ω       R2= 220Ω        R3= 120Ω
+
+![image](https://user-images.githubusercontent.com/105681693/172313089-1f528f16-0504-4071-8fe3-2db92dda591d.png)
+
+Posición A:
+Vr1= 6,01V       Vr2= 1,35V       Vr3= 2,75V     Vr4= 1,88V       Vr5= 3,99V
+Posición B:
+Vr1= 6,71V       Vr2= 3,73V       Vr3= 3,05V     Vr5= 4,51V
+Posición C:
+Vr1= 8,1V        Vr2= 4,50V       Vr5= 5,4V
+
+![image](https://user-images.githubusercontent.com/105681693/172313933-be331c9e-f4dd-4790-bd07-eb8dfa234e9a.png)
+
+R) A: Vr2=    4,31V 
+   B: V(AB)=  6,77V
+
+![image](https://user-images.githubusercontent.com/105681693/172314194-2785eb11-5523-412f-9060-df66c3052f55.png)
+![image](https://user-images.githubusercontent.com/105681693/172314240-4ef13bd2-1444-4363-9896-88d7f2fceaf1.png)
+
+R) Voltaje mínimo= 2,62V    Voltaje máximo=5,58V
+
+![image](https://user-images.githubusercontent.com/105681693/172314525-4f811e28-d3de-4a40-a710-0f16bc37822e.png)
+![image](https://user-images.githubusercontent.com/105681693/172314572-5d06c50a-cbd0-4c70-a09e-d84128181e1f.png)
+
+R) Rt=108,6kΩ      ->       Vr5= 5,15V
+
+![image](https://user-images.githubusercontent.com/105681693/172314861-517ed261-b972-40e2-8b7e-6565a20615eb.png)
+
+R) Pt= 250mW
+
+![image](https://user-images.githubusercontent.com/105681693/172314954-6c98ca57-0b42-4fe7-b68f-cb161a5411f0.png)
+
+R) Vs= 125V
+
+![image](https://user-images.githubusercontent.com/105681693/172315315-c5bd883b-a58b-4004-82b2-2634fca82f3b.png)
+
+R) R1= 0,35kΩ      R2= 0,69kΩ        R3= 1,38kΩ
+
+![image](https://user-images.githubusercontent.com/105681693/172315564-2df0ca5c-1b0c-4612-b31e-0499127e9327.png)
+
+R) El voltaje se determinaría realizando una medición de voltaje con respecto a tierra. Se pondría la punta negativa del multímetro en la tierra de la fuente y la  punta positiva del multímetro se la colocaría en la pata de la resistencia 2, midiendo así el voltaje en esa resistencia.
+
+![image](https://user-images.githubusercontent.com/105681693/172315812-ad8fbcf9-95db-4e36-92ff-90382815d627.png)
+
+R) Como el circuito esta conectado en serie, el voltaje se divide para cada una de las resistencias. Se podría considerar la posibilidad de que una parte del circuito se encuentre abierta y solo la resistencia bien conectada mida el voltaje total. O también que una resistencia puede estar dañada o quemada dando paso al 
+voltaje total hacia la resistencia R2.
+
+![image](https://user-images.githubusercontent.com/105681693/172316267-4b089b55-c039-489e-bcd0-815fa154b413.png)
+![image](https://user-images.githubusercontent.com/105681693/172316302-64ce5d34-a380-4966-b7b4-e4085e1b8486.png)
+
+R) Mediría en R2 dándome I= 25mA
+
 
 
 ### Capítulo 4:
 
-![image](https://user-images.githubusercontent.com/105681693/170414273-35e01b9a-c034-4e5e-8b62-8a41c1df9797.png)
+![image](https://user-images.githubusercontent.com/105681693/172317084-cf58fd15-cbc1-4d93-8baa-8d9aa22b2111.png)
 
-W= P x t => W= 1k x 3600 = 3.6M J
+R)Si se encuentran en paralelo todas las resistencias.
 
-![image](https://user-images.githubusercontent.com/105681693/170498388-8f171f39-528f-4215-a201-f00c2fb1fa19.png)
 
-R) 0.416W
 
-![image](https://user-images.githubusercontent.com/105681693/170498790-ed7a652d-dd39-4406-8661-d58a1208a2d4.png)
 
-a) 1kW   b) 3.750kw   c) 0.160kW   d)50kW
 
-![image](https://user-images.githubusercontent.com/105681693/170503462-66808298-5e87-440a-b6c3-8ef870e62bed.png)
 
-a) 1000mW   b) 400mW   c) 2mW   d) 12.5mW
 
-![image](https://user-images.githubusercontent.com/105681693/170503755-9a8b9364-fe99-469d-9d83-a16da6baa00a.png)
 
-a) 1500W   b) 50000W   c) 0.350W   d) 0.009W
 
-![image](https://user-images.githubusercontent.com/105681693/170511137-bb526135-0e5a-49f7-9b57-5dcf853ef876.png)
 
-R) 300kW/h
 
-![image](https://user-images.githubusercontent.com/105681693/170511659-7cdd1863-2056-4773-a16f-d0a6aa25ed30.png)
 
-R) Deben haber 5A en 21ms.
 
-![image](https://user-images.githubusercontent.com/105681693/170512661-8cfd8289-bd16-4383-a084-cc300aeb3310.png)
 
-R) 0.0165 W
 
-![image](https://user-images.githubusercontent.com/105681693/170512896-91e31f2a-851f-403a-9b0a-9d569a7af330.png)
 
-R) 1175  W
 
-![image](https://user-images.githubusercontent.com/105681693/170513103-48032f2f-1d8d-413d-b85e-3b10e7c3437a.png)
 
-R) 5.29 W
 
-![image](https://user-images.githubusercontent.com/105681693/170513215-011aaa82-3618-4891-8bb2-7436004dce6b.png)
 
-R) 25Ω
 
-![image](https://user-images.githubusercontent.com/105681693/170513372-b27779d2-0159-4355-9627-d562ec60ce74.png)
 
-R) 0.68W
 
-![image](https://user-images.githubusercontent.com/105681693/170513833-a9b796d9-e723-4bca-b800-54a3024d8b57.png)
 
-![image](https://user-images.githubusercontent.com/105681693/170513891-8d1b9220-0b3b-4b54-879e-80959b84f29d.png)
 
-90h 60min/1h x 60s/1min=324000s
-90h=324000s
-I=1.25/10
-I=0.125 A
 
-I=Q/t
-0.125=Q/324000
-Q=0.125x324000
-Q=40500 C
 
-V=W/Q
-1.25=W/40500
-W=50625W
 
-P=W/t
-P=50625/324000
-P=0.156
-P=156 mW
 
-![image](https://user-images.githubusercontent.com/105681693/170514093-cde724d0-3fae-4d43-a675-bfe39c6b4f4f.png)
 
-R) 36 Ah
 
-![image](https://user-images.githubusercontent.com/105681693/170514221-b25325ed-c55c-4fd7-a066-904d244cb7da.png)
 
-R) 0.013 A
 
-![image](https://user-images.githubusercontent.com/105681693/170514327-69556a34-4a3d-4576-a6b4-d3e6f792d8a4.png)
 
-Eficiencia=  Psalida/Pentrada
-(85%)/(100%)=Psalida/Pentrada
 
-Psalida=0.85x 5							
-Psalida=4.25 W
+
 
 ## Conclusiones:
 
@@ -179,8 +207,8 @@ Psalida=4.25 W
 
 ## Bibliografía:
 
-- https://www.canva.com/design/DAFBwj2jzN8/rjVX3gkaLBRk7SWrSoNhYw/edit?layoutQuery=mapa+mental
-- https://telcom.jaol.net/impedancia-electrica/
+- https://www.canva.com/design/DAFC5fU_1C4/uSQj_ntk_1dMaVZ5LygV9g/edit?layoutQuery=mapa+menal
+
 - file:///C:/Users/EQUIPO/Desktop/Circuitos/5%20Principios%20de%20circuitos%20electricos%20Floyd-protegido.pdf
 
 
